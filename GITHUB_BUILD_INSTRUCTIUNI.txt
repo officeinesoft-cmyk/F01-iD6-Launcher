@@ -1,0 +1,17 @@
+CUM GENEREZI APK-UL ONLINE CU GITHUB
+
+1. Intra pe github.com si creeaza un cont daca nu ai.
+2. Creeaza un repository nou, de exemplu: F01-iD6-Launcher.
+3. Dezarhiveaza acest ZIP pe PC.
+4. In repository foloseste Add file > Upload files.
+5. Incarca TOT continutul folderului dezarhivat, inclusiv folderul .github.
+6. Apasa Commit changes.
+7. Intra in fila Actions.
+8. Alege workflow-ul: Build F01 iD6 APK.
+9. Apasa Run workflow > Run workflow.
+10. Dupa terminarea build-ului, deschide rularea finalizata.
+11. La Artifacts descarca: F01-iD6-Launcher-APK.
+12. In arhiva descarcata vei avea:
+    F01_iD6_Launcher_1920x720.apk
+
+APK-ul poate fi copiat pe USB si instalat pe HU Android.
